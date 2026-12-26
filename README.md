@@ -2,7 +2,7 @@
 
 Aplicación web Full Stack para gestionar un catálogo de servicios de reparación informática. El panel de administración permite registrar, consultar, modificar y eliminar reparaciones, con persistencia en Oracle Database a través de una API REST desarrollada en Java.
 
-Proyecto académico de Desarrollo de Aplicaciones Multiplataforma (DAM), adaptado como proyecto de portfolio.
+Proyecto académico desarrollado en colaboración con el profesor durante la formación en Desarrollo de Aplicaciones Multiplataforma (DAM), posteriormente adaptado, validado y documentado para mi portfolio profesional.
 
 > **English summary:** Full-stack repair service management application built with Java 21, Spring Boot, Angular and Oracle Database. It provides a CRUD administration interface backed by a REST API and persistent relational storage.
 
