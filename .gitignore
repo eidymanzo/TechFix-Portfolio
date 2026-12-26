@@ -1,0 +1,41 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+*.pem
+*.key
+*.jks
+*.p12
+*.pfx
+
+# Java and Maven
+target/
+*.class
+*.log
+
+# Angular and Node.js
+node_modules/
+dist/
+.angular/
+coverage/
+
+# IDE configuration
+.idea/
+.vscode/
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+
+# Oracle JDBC library
+/BACKEND/Librerias/ojdbc11.jar
+
+
+# Third-party commercial template
+/Plantilla_HTML5/
+/FRONTEND/TECHFIX/

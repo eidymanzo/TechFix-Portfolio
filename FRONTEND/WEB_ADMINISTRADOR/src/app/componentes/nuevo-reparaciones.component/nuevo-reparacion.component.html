@@ -1,0 +1,75 @@
+<div class="container-fluid">
+    <h3>Nueva Reparación (Panel del Administrador)</h3>
+
+    <form [formGroup]="miFormulario" (ngSubmit)="f_guardar()" class="row">
+        <div class="row">
+            <div class="form-group col-12 col-md-2">
+                <label class="form-label">Id Reparación</label>
+                <input type="text" class="form-control" formControlName="idReparacion">
+                @if(fc.idReparacion.touched && fc.idReparacion.invalid){
+                    <div class="alert alert-danger">
+                        @if(fc.idReparacion.hasError('required')){
+                            <div>Obligatorio</div>
+                        }
+                    </div>
+                }
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="form-group col-12 col-md-4">
+                <label class="form-label">Servicio Prestado</label>
+                <input type="text" class="form-control" formControlName="servicio">
+                @if(fc.servicio.touched && fc.servicio.invalid){
+                    <div class="alert alert-danger">
+                        @if(fc.servicio.hasError('required')){
+                            <div>Obligatorio</div>
+                        }
+                    </div>
+                }
+            </div>
+
+            <div class="form-group col-12 col-md-1">
+                <label class="form-label">Precio</label>
+                <input type="text" class="form-control" formControlName="precio">
+                @if(fc.precio.touched && fc.precio.invalid){
+                    <div class="alert alert-danger">
+                        @if(fc.precio.hasError('required')){
+                            <div>Obligatorio</div>
+                        }
+                        @if(fc.precio.hasError('pattern')){
+                            <div>Formato incorrecto. Solo números, con dos decimales.</div>
+                        }
+                    </div>
+                }
+            </div>
+            
+            <div class="form-group col-12 col-md-1">
+                <label class="form-label">Horas</label>
+                <input type="text" class="form-control" formControlName="horas">
+                @if(fc.horas.touched && fc.horas.invalid){
+                    <div class="alert alert-danger">
+                        @if(fc.horas.hasError('required')){
+                            <div>Obligatorio</div>
+                        }
+                        @if(fc.horas.hasError('pattern')){
+                            <div>Formato incorrecto. Solo números, entre 1 y 4 dígitos</div>
+                        }                
+                    </div>
+                }
+            </div>
+        </div>
+      
+        <div class="row">
+            <div class="form-group col-12 col-md-2">
+                <label class="form-label">&nbsp;</label>
+                <button type="submit" class="form-control btn btn-primary" [disabled]="miFormulario.invalid">Guardar</button>
+            </div>  
+
+            <div class="form-group col-12 col-md-2">
+                <label class="form-label">&nbsp;</label>
+                <button type="button" class="form-control btn btn-warning" (click)="f_volver()">Volver</button>
+            </div>  
+        </div>
+    </form>  
+</div>
